@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=LibertySTT
+Comment=Fast and Accurate Speech-to-Text
+Exec=/home/mjz/GitProjects/LibertySTT/libertystt.sh
+Icon=/home/mjz/GitProjects/LibertySTT/icon.svg
+Terminal=false
+Categories=Utility;AudioVideo;Audio;
+StartupNotify=true
+X-GNOME-Autostart-enabled=true
+
