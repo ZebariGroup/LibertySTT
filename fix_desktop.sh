@@ -31,3 +31,6 @@ fi
 echo "✅ Done! You should now see LibertySTT in your application menu and on your desktop."
 
 
+
+
+

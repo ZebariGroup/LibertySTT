@@ -36,3 +36,6 @@ echo "You can find it in your application menu"
 echo "or run it manually with: $INSTALL_DIR/libertystt.sh"
 echo "======================================"
 
+
+
+
